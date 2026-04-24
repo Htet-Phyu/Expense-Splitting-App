@@ -1,0 +1,17 @@
+{
+  "expo": {
+    "name": "Expense Splitting Application",
+    "slug": "expense-splitting-application",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "platforms": ["ios", "android", "web"],
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow access to photos to attach a receipt to an expense."
+        }
+      ]
+    ]
+  }
+}
